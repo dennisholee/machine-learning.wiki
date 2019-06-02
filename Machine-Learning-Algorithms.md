@@ -1,3 +1,7 @@
+## Root Mean Square Error (RMSE)
+* Measures the differences between values (sample or population values) predicted by a model or an estimator and the values observed. 
+* RMSD is a measure of accuracy, to compare forecasting errors of different models for a particular dataset.
+* RMSD is always non-negative and in general, a lower RMSD is better than a higher one.
 
 ## Cross-Validation
 * Split dataset into a set of folds which are used as separate training and test datasets
