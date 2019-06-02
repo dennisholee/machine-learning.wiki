@@ -1,3 +1,8 @@
+
+## Cross-Validation
+* Split dataset into a set of folds which are used as separate training and test datasets
+
+# Algorithm
 Logistics is an extension of Linear Classification
 * Additional activator function
 
