@@ -4,7 +4,13 @@
 * RMSD is always non-negative and in general, a lower RMSD is better than a higher one.
 
 ## Bias Variance Trade Off
-reduce variance at the cost of introducing some bias
+
+![](https://github.com/dennisholee/machine-learning/blob/master/images/Bias%20Variance%20Trade%20Off.png)
+
+### Regularization
+
+* If the linear model contains many predictor variables or if these variables are correlated, the standard OLS parameter estimates have large variance, thus making the model unreliable.
+* To counter this, you can use regularization - a technique allowing to decrease this variance at the cost of introducing some bias. Finding a good bias-variance trade-off allows to minimize the model's total error.
 
 ## Cross-Validation
 * Split dataset into a set of folds which are used as separate training and test datasets
